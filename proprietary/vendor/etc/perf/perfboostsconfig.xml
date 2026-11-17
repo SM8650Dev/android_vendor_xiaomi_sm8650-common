@@ -419,7 +419,7 @@
 
         <!-- Type="1", Vertical Scroll boost -->
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="60"
+            Id="0x00001080" Type="1" Enable="true" Target="pineapple"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
                        0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
